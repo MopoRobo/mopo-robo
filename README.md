@@ -66,3 +66,7 @@ v2.0.0
 
 v2.0.1
 - Fixed screen label
+
+v2.1.0
+- Added code for autonomous driving with placeholder values for time
+- Slightly edited screen display
