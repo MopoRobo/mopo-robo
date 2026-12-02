@@ -70,3 +70,10 @@ v2.0.1
 v2.1.0
 - Added code for autonomous driving with placeholder values for time
 - Slightly edited screen display
+
+v2.2.0
+- Added second side for autonomous driving
+- Edited times for autonomous driving
+
+v2.2.1
+- Changed times for autonomous again
